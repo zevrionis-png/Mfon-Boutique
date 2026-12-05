@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curated womenswear, luxury handbags, kids' fashion, and signature fragrances in Uyo, Akwa Ibom. Browse our catalog and order via WhatsApp.">
+  <meta name="theme-color" content="#1A1517">
+  <title>Mfon Boutique | Curated Fashion, Bags &amp; Fragrances — Uyo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <div class="announcement-bar">
+    <span>Complimentary delivery to Eket &bull; Same-day dispatch within Uyo</span>
+    <span class="demo-tag">Sample Showcase by <a href="https://wa.me/message/5ZYHBNJBEVUPJ1" target="_blank" rel="noopener">ZEVRIONIS</a></span>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Mfon<span>.</span>Boutique</a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="#catalog">Collection</a>
+        <a href="#services">Delivery &amp; Wholesale</a>
+        <a href="#visit">Visit Boutique</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="bag-trigger" id="openBagBtn" aria-label="Open shopping bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="bag-label">Bag</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+        <a class="btn btn-primary btn-sm hide-mobile" id="headerOrder" href="#" target="_blank" rel="noopener">WhatsApp Concierge</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Abak Road, Uyo &bull; Akwa Ibom</p>
+          <h1>Refined style &amp; signature scents, effortlessly delivered.</h1>
+          <p class="lead">
+            Discover curated womenswear, structured leather handbags, children’s sets, and long-lasting oil perfumes. Select your pieces and complete your order seamlessly via WhatsApp.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#catalog">Explore Collection</a>
+            <a class="btn btn-outline" href="#services">Wholesale &amp; Delivery</a>
+          </div>
+          <dl class="hero-metrics">
+            <div>
+              <dt>Eket Delivery</dt>
+              <dd>Complimentary</dd>
+            </div>
+            <div>
+              <dt>Uyo Dispatch</dt>
+              <dd>Same-Day</dd>
+            </div>
+            <div>
+              <dt>Resellers</dt>
+              <dd>Wholesale &amp; Dropship</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-showcase" aria-hidden="true">
+          <div class="showcase-card">
+            <div class="showcase-visual">
+              <svg viewBox="0 0 120 120" fill="none">
+                <rect x="48" y="16" width="24" height="16" rx="3" fill="currentColor"/>
+                <rect x="53" y="32" width="14" height="10" fill="currentColor" opacity="0.65"/>
+                <rect x="30" y="42" width="60" height="64" rx="10" fill="currentColor"/>
+                <path d="M40 54v40" stroke="#FAF7F5" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="60" cy="74" r="11" stroke="#FAF7F5" stroke-opacity="0.35" stroke-width="2.5"/>
+              </svg>
+            </div>
+            <div class="showcase-caption">
+              <div>
+                <span class="caption-tag">Featured Duo</span>
+                <strong>Weekend Fragrance Set</strong>
+              </div>
+              <span class="caption-price">₦8,000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Curated Inventory</p>
+            <h2>The Boutique Collection</h2>
+          </div>
+          <p class="section-desc">Add multiple pieces to your bag for a single combined checkout, or tap instant order on any item.</p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+          <div class="search-wrapper">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input class="search-input" id="search" type="search" placeholder="Search styles, sizes, scents..." aria-label="Search products">
+          </div>
+        </div>
+
+        <div class="product-grid" id="grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Delivery & Wholesale -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Logistics &amp; Trade</p>
+            <h2>Delivery &amp; Wholesale Program</h2>
+          </div>
+          <p class="section-desc">Flexible fulfillment across Akwa Ibom and nationwide, alongside dedicated support for retail partners.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-index">01</span>
+            <h3>Logistics &amp; Fulfillment</h3>
+            <ul class="service-list">
+              <li><strong>Eket Orders:</strong> Free doorstep delivery on every purchase, no minimum spend.</li>
+              <li><strong>Uyo Metro:</strong> Same-day rider dispatch for a flat local rate.</li>
+              <li><strong>Nationwide Shipping:</strong> Reliable interstate park and courier delivery across Nigeria.</li>
+              <li><strong>In-Store Pickup:</strong> Reserve online and collect at our Abak Road boutique.</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">02</span>
+            <h3>Wholesale &amp; Dropshipping</h3>
+            <ul class="service-list">
+              <li><strong>Tiered Bulk Pricing:</strong> Competitive margins on oil perfumes, body mists, and kids’ wear.</li>
+              <li><strong>Blind Dropshipping:</strong> We package and dispatch directly to your end customers.</li>
+              <li><strong>Marketing Assets:</strong> High-resolution product photography provided for your social storefront.</li>
+              <li><strong>Dedicated Trade Desk:</strong> Request our live wholesale catalog directly on WhatsApp.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Contact -->
+    <section class="visit-section" id="visit">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="visit-details">
+            <p class="eyebrow eyebrow-light">Flagship Store</p>
+            <h2>Visit Us in Uyo</h2>
+            <p class="visit-lead">Experience our fragrances in person or consult with our stylists seven days a week on WhatsApp.</p>
+
+            <dl class="contact-specs">
+              <div>
+                <dt>Boutique Address</dt>
+                <dd>Abak Road, Uyo, Akwa Ibom State</dd>
+              </div>
+              <div>
+                <dt>Store Hours</dt>
+                <dd>Monday – Saturday: 9:00 AM – 7:00 PM</dd>
+              </div>
+              <div>
+                <dt>Direct WhatsApp Line</dt>
+                <dd><a id="contactNumber" href="#" target="_blank" rel="noopener">+234 814 098 7265</a></dd>
+              </div>
+            </dl>
+
+            <a class="btn btn-gold" id="contactOrder" href="#" target="_blank" rel="noopener">Message Boutique on WhatsApp</a>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              title="Mfon Boutique Location on Abak Road, Uyo"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Abak+Road,+Uyo,+Akwa+Ibom&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Mfon Boutique (Sample Showcase). All rights reserved.</p>
+      <p>Designed &amp; built by <a href="https://wa.me/message/5ZYHBNJBEVUPJ1" target="_blank" rel="noopener">ZEVRIONIS</a></p>
+    </div>
+  </footer>
+
+  <!-- Slide-over Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping Bag" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>Your Shopping Bag</h2>
+      <button type="button" class="icon-btn" id="closeBagBtn" aria-label="Close shopping bag">&times;</button>
+    </div>
+    <div class="drawer-body" id="bagItems"></div>
+    <div class="drawer-footer" id="drawerFooter" hidden>
+      <div class="bag-total">
+        <span>Estimated Total</span>
+        <strong id="bagTotal">₦0</strong>
+      </div>
+      <button type="button" class="btn btn-primary btn-block" id="checkoutWhatsAppBtn">Complete Order on WhatsApp</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
